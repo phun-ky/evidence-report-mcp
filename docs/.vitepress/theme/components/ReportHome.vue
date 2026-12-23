@@ -133,8 +133,7 @@ const links = [
               ><span>OSV.dev, retrieved 19 Nov 2026 11:17:18 UTC</span>
             </div>
             <div v-for="f in findings" :key="f.ref" class="row">
-              <b>{{ f.severity }}</b
-              ><span
+              <b>{{ f.severity }}</b><span
                 >{{ f.message }} <span class="muted">{{ f.ref }}</span></span
               >
             </div>
